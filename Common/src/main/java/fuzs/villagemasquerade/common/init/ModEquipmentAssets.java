@@ -1,5 +1,6 @@
 package fuzs.villagemasquerade.common.init;
 
+import fuzs.villagemasquerade.common.VillageMasquerade;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.npc.villager.VillagerProfession;
 import net.minecraft.world.item.equipment.EquipmentAsset;
@@ -28,51 +29,29 @@ public class ModEquipmentAssets {
             VillagerProfession.TOOLSMITH);
     public static final ResourceKey<EquipmentAsset> WEAPONSMITH_EQUIPMENT_ASSET = createEquipmentAssetKey(
             VillagerProfession.WEAPONSMITH);
-    public static final ResourceKey<EquipmentAsset> LEGACY_FARMER_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "legacy_farmer");
-    public static final ResourceKey<EquipmentAsset> LEGACY_LIBRARIAN_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "legacy_librarian");
-    public static final ResourceKey<EquipmentAsset> LEGACY_NITWIT_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "legacy_nitwit");
-    public static final ResourceKey<EquipmentAsset> LEGACY_PRIEST_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "legacy_priest");
-    public static final ResourceKey<EquipmentAsset> WANDERING_TRADER_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "wandering_trader");
-    public static final ResourceKey<EquipmentAsset> IRON_GOLEM_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "iron_golem");
-    public static final ResourceKey<EquipmentAsset> EVOKER_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "evoker");
-    public static final ResourceKey<EquipmentAsset> PILLAGER_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "pillager");
-    public static final ResourceKey<EquipmentAsset> VINDICATOR_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "vindicator");
-    public static final ResourceKey<EquipmentAsset> WITCH_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "witch");
-    public static final ResourceKey<EquipmentAsset> WITCH_HAT_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "witch_hat");
-    public static final ResourceKey<EquipmentAsset> SANTA_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "santa");
-    public static final ResourceKey<EquipmentAsset> SANTA_HAT_EQUIPMENT_ASSET = ModRegistry.REGISTRIES.key(
-            EquipmentAssets.ROOT_ID,
-            "santa_hat");
+    public static final ResourceKey<EquipmentAsset> LEGACY_FARMER_EQUIPMENT_ASSET = register("legacy_farmer");
+    public static final ResourceKey<EquipmentAsset> LEGACY_LIBRARIAN_EQUIPMENT_ASSET = register("legacy_librarian");
+    public static final ResourceKey<EquipmentAsset> LEGACY_NITWIT_EQUIPMENT_ASSET = register("legacy_nitwit");
+    public static final ResourceKey<EquipmentAsset> LEGACY_PRIEST_EQUIPMENT_ASSET = register("legacy_priest");
+    public static final ResourceKey<EquipmentAsset> WANDERING_TRADER_EQUIPMENT_ASSET = register("wandering_trader");
+    public static final ResourceKey<EquipmentAsset> IRON_GOLEM_EQUIPMENT_ASSET = register("iron_golem");
+    public static final ResourceKey<EquipmentAsset> EVOKER_EQUIPMENT_ASSET = register("evoker");
+    public static final ResourceKey<EquipmentAsset> PILLAGER_EQUIPMENT_ASSET = register("pillager");
+    public static final ResourceKey<EquipmentAsset> VINDICATOR_EQUIPMENT_ASSET = register("vindicator");
+    public static final ResourceKey<EquipmentAsset> WITCH_EQUIPMENT_ASSET = register("witch");
+    public static final ResourceKey<EquipmentAsset> WITCH_HAT_EQUIPMENT_ASSET = register("witch_hat");
+    public static final ResourceKey<EquipmentAsset> SANTA_EQUIPMENT_ASSET = register("santa");
+    public static final ResourceKey<EquipmentAsset> SANTA_HAT_EQUIPMENT_ASSET = register("santa_hat");
 
     public static void bootstrap() {
         // NO-OP
     }
 
     private static ResourceKey<EquipmentAsset> createEquipmentAssetKey(ResourceKey<VillagerProfession> resourceKey) {
-        return ModRegistry.REGISTRIES.key(EquipmentAssets.ROOT_ID, resourceKey.identifier().getPath());
+        return register(resourceKey.identifier().getPath());
+    }
+
+    private static ResourceKey<EquipmentAsset> register(String path) {
+        return ResourceKey.create(EquipmentAssets.ROOT_ID, VillageMasquerade.id(path));
     }
 }

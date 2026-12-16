@@ -1,5 +1,6 @@
 package fuzs.villagemasquerade.common.init;
 
+import fuzs.villagemasquerade.common.VillageMasquerade;
 import fuzs.villagemasquerade.common.util.VillagerTradingHelper;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
@@ -8,86 +9,59 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.trading.VillagerTrade;
 
 public class ModVillagerTraders {
-    public static final ResourceKey<VillagerTrade> ARMORER_5_EMERALD_ARMORER_GOGGLES = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> ARMORER_5_EMERALD_ARMORER_GOGGLES = register(
             "armorer/5/emerald_armorer_goggles");
-    public static final ResourceKey<VillagerTrade> ARMORER_5_EMERALD_ARMORER_APRON = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> ARMORER_5_EMERALD_ARMORER_APRON = register(
             "armorer/5/emerald_armorer_apron");
-    public static final ResourceKey<VillagerTrade> BUTCHER_5_EMERALD_BUTCHER_HEADBAND = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> BUTCHER_5_EMERALD_BUTCHER_HEADBAND = register(
             "butcher/5/emerald_butcher_headband");
-    public static final ResourceKey<VillagerTrade> BUTCHER_5_EMERALD_BUTCHER_APRON = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> BUTCHER_5_EMERALD_BUTCHER_APRON = register(
             "butcher/5/emerald_butcher_apron");
-    public static final ResourceKey<VillagerTrade> CARTOGRAPHER_5_EMERALD_CARTOGRAPHER_MONOCLE = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> CARTOGRAPHER_5_EMERALD_CARTOGRAPHER_MONOCLE = register(
             "cartographer/5/emerald_cartographer_monocle");
-    public static final ResourceKey<VillagerTrade> CARTOGRAPHER_5_EMERALD_CARTOGRAPHER_HARNESS = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> CARTOGRAPHER_5_EMERALD_CARTOGRAPHER_HARNESS = register(
             "cartographer/5/emerald_cartographer_harness");
-    public static final ResourceKey<VillagerTrade> CLERIC_5_EMERALD_CLERIC_COLLAR = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> CLERIC_5_EMERALD_CLERIC_COLLAR = register(
             "cleric/5/emerald_cleric_collar");
-    public static final ResourceKey<VillagerTrade> CLERIC_5_EMERALD_CLERIC_ROBE = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> CLERIC_5_EMERALD_CLERIC_ROBE = register(
             "cleric/5/emerald_cleric_robe");
-    public static final ResourceKey<VillagerTrade> FARMER_5_EMERALD_FARMER_HAT = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> FARMER_5_EMERALD_FARMER_HAT = register(
             "farmer/5/emerald_farmer_hat");
-    public static final ResourceKey<VillagerTrade> FARMER_5_EMERALD_FARMER_BELT = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> FARMER_5_EMERALD_FARMER_BELT = register(
             "farmer/5/emerald_farmer_belt");
-    public static final ResourceKey<VillagerTrade> FISHERMAN_5_EMERALD_FISHERMAN_HAT = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> FISHERMAN_5_EMERALD_FISHERMAN_HAT = register(
             "fisherman/5/emerald_fisherman_hat");
-    public static final ResourceKey<VillagerTrade> FISHERMAN_5_EMERALD_FISHERMAN_VEST = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> FISHERMAN_5_EMERALD_FISHERMAN_VEST = register(
             "fisherman/5/emerald_fisherman_vest");
-    public static final ResourceKey<VillagerTrade> FISHERMAN_5_EMERALD_FISHERMAN_LEGGINGS = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> FISHERMAN_5_EMERALD_FISHERMAN_LEGGINGS = register(
             "fisherman/5/emerald_fisherman_leggings");
-    public static final ResourceKey<VillagerTrade> FLETCHER_5_EMERALD_FLETCHER_HAT = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> FLETCHER_5_EMERALD_FLETCHER_HAT = register(
             "fletcher/5/emerald_fletcher_hat");
-    public static final ResourceKey<VillagerTrade> FLETCHER_5_EMERALD_FLETCHER_BELT = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> FLETCHER_5_EMERALD_FLETCHER_BELT = register(
             "fletcher/5/emerald_fletcher_belt");
-    public static final ResourceKey<VillagerTrade> LEATHERWORKER_5_EMERALD_LEATHERWORKER_APRON = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> LEATHERWORKER_5_EMERALD_LEATHERWORKER_APRON = register(
             "leatherworker/5/emerald_leatherworker_apron");
-    public static final ResourceKey<VillagerTrade> LIBRARIAN_5_EMERALD_LIBRARIAN_HEADWEAR = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> LIBRARIAN_5_EMERALD_LIBRARIAN_HEADWEAR = register(
             "librarian/5/emerald_librarian_headwear");
-    public static final ResourceKey<VillagerTrade> LIBRARIAN_5_EMERALD_LIBRARIAN_TOGA = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> LIBRARIAN_5_EMERALD_LIBRARIAN_TOGA = register(
             "librarian/5/emerald_librarian_toga");
-    public static final ResourceKey<VillagerTrade> MASON_5_EMERALD_MASON_APRON = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> MASON_5_EMERALD_MASON_APRON = register(
             "mason/5/emerald_mason_apron");
-    public static final ResourceKey<VillagerTrade> SHEPHERD_5_EMERALD_SHEPHERD_HAT = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> SHEPHERD_5_EMERALD_SHEPHERD_HAT = register(
             "shepherd/5/emerald_shepherd_hat");
-    public static final ResourceKey<VillagerTrade> SHEPHERD_5_EMERALD_SHEPHERD_VEST = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> SHEPHERD_5_EMERALD_SHEPHERD_VEST = register(
             "shepherd/5/emerald_shepherd_vest");
-    public static final ResourceKey<VillagerTrade> TOOLSMITH_5_EMERALD_TOOLSMITH_APRON = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> TOOLSMITH_5_EMERALD_TOOLSMITH_APRON = register(
             "toolsmith/5/emerald_toolsmith_apron");
-    public static final ResourceKey<VillagerTrade> WEAPONSMITH_5_EMERALD_WEAPONSMITH_EYEPATCH = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> WEAPONSMITH_5_EMERALD_WEAPONSMITH_EYEPATCH = register(
             "weaponsmith/5/emerald_weaponsmith_eyepatch");
-    public static final ResourceKey<VillagerTrade> WEAPONSMITH_5_EMERALD_WEAPONSMITH_APRON = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> WEAPONSMITH_5_EMERALD_WEAPONSMITH_APRON = register(
             "weaponsmith/5/emerald_weaponsmith_apron");
-    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_WANDERING_TRADER_HOOD = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_WANDERING_TRADER_HOOD = register(
             "wandering_trader/emerald_wandering_trader_hood");
-    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_WANDERING_TRADER_ROBE = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_WANDERING_TRADER_ROBE = register(
             "wandering_trader/emerald_wandering_trader_robe");
-    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_WANDERING_TRADER_LEGGINGS = ModRegistry.REGISTRIES.key(
-            Registries.VILLAGER_TRADE,
+    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_WANDERING_TRADER_LEGGINGS = register(
             "wandering_trader/emerald_wandering_trader_leggings");
 
     public static void bootstrap(BootstrapContext<VillagerTrade> context) {
@@ -148,5 +122,9 @@ public class ModVillagerTraders {
         context.register(WANDERING_TRADER_EMERALD_WANDERING_TRADER_LEGGINGS,
                 VillagerTradingHelper.createWanderingTraderTrade(ModItems.WANDERING_TRADER_LEGGINGS_ITEM,
                         EquipmentSlot.LEGS));
+    }
+
+    private static ResourceKey<VillagerTrade> register(String path) {
+        return ResourceKey.create(Registries.VILLAGER_TRADE, VillageMasquerade.id(path));
     }
 }

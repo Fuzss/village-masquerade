@@ -1,5 +1,6 @@
 package fuzs.villagemasquerade.common.init;
 
+import fuzs.villagemasquerade.common.VillageMasquerade;
 import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -43,10 +44,13 @@ public class ModLootTables {
     }
 
     static ResourceKey<LootTable> registerLootTableInjection(ResourceKey<LootTable> resourceKey) {
-        ResourceKey<LootTable> newResourceKey = ModRegistry.REGISTRIES.key(Registries.LOOT_TABLE,
-                "inject/" + resourceKey.identifier().getPath());
+        ResourceKey<LootTable> newResourceKey = register("inject/" + resourceKey.identifier().getPath());
         LOOT_TABLE_INJECTIONS.put(resourceKey.identifier(), newResourceKey);
         return newResourceKey;
+    }
+
+    private static ResourceKey<LootTable> register(String path) {
+        return ResourceKey.create(Registries.LOOT_TABLE, VillageMasquerade.id(path));
     }
 
     public static void onLootTableLoad(Identifier identifier, LootTable.Builder lootTable, HolderGetter.Provider registries) {

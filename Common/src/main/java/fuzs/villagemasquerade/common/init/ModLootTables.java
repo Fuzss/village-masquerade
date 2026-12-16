@@ -43,7 +43,7 @@ public class ModLootTables {
     }
 
     static ResourceKey<LootTable> registerLootTableInjection(ResourceKey<LootTable> resourceKey) {
-        ResourceKey<LootTable> newResourceKey = ModRegistry.REGISTRIES.makeResourceKey(Registries.LOOT_TABLE,
+        ResourceKey<LootTable> newResourceKey = ModRegistry.REGISTRIES.key(Registries.LOOT_TABLE,
                 "inject/" + resourceKey.identifier().getPath());
         LOOT_TABLE_INJECTIONS.put(resourceKey.identifier(), newResourceKey);
         return newResourceKey;

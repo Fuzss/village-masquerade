@@ -1,7 +1,7 @@
 package fuzs.villagemasquerade.common.init;
 
-import fuzs.puzzleslib.common.api.init.v3.registry.ContentRegistrationHelper;
-import fuzs.puzzleslib.common.api.init.v3.registry.RegistryManager;
+import fuzs.puzzleslib.common.api.init.v4.ContentRegistrationHelper;
+import fuzs.puzzleslib.common.api.init.v4.registrar.RegistryManager;
 import fuzs.villagemasquerade.common.VillageMasquerade;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponentType;
@@ -31,7 +31,6 @@ public class ModRegistry {
         ModEquipmentAssets.bootstrap();
         ModBlocks.bootstrap();
         ModItems.bootstrap();
-        ModTags.bootstrap();
         ModLootTables.bootstrap();
     }
 }

@@ -16,7 +16,7 @@ public class ModEntityTypeTagsProvider extends AbstractTagsProvider<EntityType<?
 
     @Override
     public void addTags(HolderLookup.Provider registries) {
-        this.tag(ModTags.FASHIONABLE_ENTITY_TYPE_TAG)
+        this.tag(ModTags.EntityTypes.FASHIONABLE_ENTITY_TYPE_TAG)
                 .add(EntityTypeIds.ARMOR_STAND,
                         EntityTypeIds.BOGGED,
                         EntityTypeIds.DROWNED,

@@ -31,7 +31,7 @@ public class ClothingEquipmentHandler {
             EquipmentSlot.CHEST,
             EquipmentSlot.LEGS);
     private static final TargetingConditions.Selector ENEMY_SELECTOR = (LivingEntity livingEntity, ServerLevel serverLevel) -> {
-        return isWearingOutfit(livingEntity, ModTags.ENEMY_CLOTHING_ITEM_TAG);
+        return isWearingOutfit(livingEntity, ModTags.Items.ENEMY_CLOTHING_ITEM_TAG);
     };
 
     public static EventResult onLivingDrops(LivingEntity livingEntity, DamageSource damageSource, Collection<ItemEntity> itemDrops, boolean recentlyHit) {
@@ -83,8 +83,8 @@ public class ClothingEquipmentHandler {
     }
 
     public static EventResult onMobEffectAffects(LivingEntity livingEntity, MobEffectInstance mobEffect) {
-        if (isWearingOutfit(livingEntity, ModTags.WITCH_CLOTHING_ITEM_TAG)) {
-            if (mobEffect.getEffect().is(ModTags.WITCH_CLOTHING_RESISTANT_TO_MOB_EFFECT_TAG)) {
+        if (isWearingOutfit(livingEntity, ModTags.Items.WITCH_CLOTHING_ITEM_TAG)) {
+            if (mobEffect.getEffect().is(ModTags.MobEffects.WITCH_CLOTHING_RESISTANT_TO_MOB_EFFECT_TAG)) {
                 return EventResult.INTERRUPT;
             }
         }

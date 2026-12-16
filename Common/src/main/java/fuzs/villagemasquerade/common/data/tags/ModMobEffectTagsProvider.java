@@ -18,7 +18,7 @@ public class ModMobEffectTagsProvider extends AbstractTagsProvider<MobEffect> {
 
     @Override
     public void addTags(HolderLookup.Provider registries) {
-        AbstractTagAppender<MobEffect> tagAppender = this.tag(ModTags.WITCH_CLOTHING_RESISTANT_TO_MOB_EFFECT_TAG);
+        AbstractTagAppender<MobEffect> tagAppender = this.tag(ModTags.MobEffects.WITCH_CLOTHING_RESISTANT_TO_MOB_EFFECT_TAG);
         registries.lookupOrThrow(Registries.MOB_EFFECT).listElements().forEach((Holder.Reference<MobEffect> holder) -> {
             if (holder.value().getCategory() == MobEffectCategory.HARMFUL) {
                 tagAppender.add(holder);

@@ -21,9 +21,9 @@ public class ModItemTagsProvider extends AbstractTagsProvider<Item> {
                 .add(ModItems.VILLAGER_HEAD_ITEM, ModItems.IRON_GOLEM_HEAD_ITEM, ModItems.ILLAGER_HEAD_ITEM);
         this.tag(ItemTags.NOTE_BLOCK_TOP_INSTRUMENTS)
                 .add(ModItems.VILLAGER_HEAD_ITEM, ModItems.IRON_GOLEM_HEAD_ITEM, ModItems.ILLAGER_HEAD_ITEM);
-        this.tag(ModTags.CLOTHING_ITEM_TAG)
-                .addTag(ModTags.HEAD_CLOTHING_ITEM_TAG, ModTags.CHEST_CLOTHING_ITEM_TAG, ModTags.LEG_CLOTHING_ITEM_TAG);
-        this.tag(ModTags.HEAD_CLOTHING_ITEM_TAG)
+        this.tag(ModTags.Items.CLOTHING_ITEM_TAG)
+                .addTag(ModTags.Items.HEAD_CLOTHING_ITEM_TAG, ModTags.Items.CHEST_CLOTHING_ITEM_TAG, ModTags.Items.LEG_CLOTHING_ITEM_TAG);
+        this.tag(ModTags.Items.HEAD_CLOTHING_ITEM_TAG)
                 .add(ModItems.ARMORER_GOGGLES_ITEM,
                         ModItems.BUTCHER_HEADBAND_ITEM,
                         ModItems.CARTOGRAPHER_MONOCLE_ITEM,
@@ -37,7 +37,7 @@ public class ModItemTagsProvider extends AbstractTagsProvider<Item> {
                         ModItems.WANDERING_TRADER_HOOD_ITEM,
                         ModItems.WITCH_HAT_ITEM,
                         ModItems.SANTA_HAT_ITEM);
-        this.tag(ModTags.CHEST_CLOTHING_ITEM_TAG)
+        this.tag(ModTags.Items.CHEST_CLOTHING_ITEM_TAG)
                 .add(ModItems.ARMORER_APRON_ITEM,
                         ModItems.BUTCHER_APRON_ITEM,
                         ModItems.CARTOGRAPHER_HARNESS_ITEM,
@@ -63,7 +63,7 @@ public class ModItemTagsProvider extends AbstractTagsProvider<Item> {
                         ModItems.VINDICATOR_JACKET_ITEM,
                         ModItems.WITCH_ROBE_ITEM,
                         ModItems.SANTA_COAT_ITEM);
-        this.tag(ModTags.LEG_CLOTHING_ITEM_TAG)
+        this.tag(ModTags.Items.LEG_CLOTHING_ITEM_TAG)
                 .add(ModItems.FISHERMAN_LEGGINGS_ITEM,
                         ModItems.NITWIT_LEGGINGS_ITEM,
                         ModItems.LEGACY_FARMER_LEGGINGS_ITEM,
@@ -77,24 +77,24 @@ public class ModItemTagsProvider extends AbstractTagsProvider<Item> {
                         ModItems.VINDICATOR_LEGGINGS_ITEM,
                         ModItems.WITCH_LEGGINGS_ITEM,
                         ModItems.SANTA_LEGGINGS_ITEM);
-        this.tag(ModTags.WANDERING_TRADER_CLOTHING_ITEM_TAG)
+        this.tag(ModTags.Items.WANDERING_TRADER_CLOTHING_ITEM_TAG)
                 .add(ModItems.WANDERING_TRADER_HOOD_ITEM,
                         ModItems.WANDERING_TRADER_ROBE_ITEM,
                         ModItems.WANDERING_TRADER_LEGGINGS_ITEM);
-        this.tag(ModTags.EVOKER_CLOTHING_ITEM_TAG)
+        this.tag(ModTags.Items.EVOKER_CLOTHING_ITEM_TAG)
                 .add(ModItems.ILLAGER_HEAD_ITEM, ModItems.EVOKER_ROBE_ITEM, ModItems.EVOKER_LEGGINGS_ITEM);
-        this.tag(ModTags.PILLAGER_CLOTHING_ITEM_TAG)
+        this.tag(ModTags.Items.PILLAGER_CLOTHING_ITEM_TAG)
                 .add(ModItems.ILLAGER_HEAD_ITEM, ModItems.PILLAGER_JACKET_ITEM, ModItems.PILLAGER_LEGGINGS_ITEM);
-        this.tag(ModTags.VINDICATOR_CLOTHING_ITEM_TAG)
+        this.tag(ModTags.Items.VINDICATOR_CLOTHING_ITEM_TAG)
                 .add(ModItems.ILLAGER_HEAD_ITEM, ModItems.VINDICATOR_JACKET_ITEM, ModItems.VINDICATOR_LEGGINGS_ITEM);
-        this.tag(ModTags.WITCH_CLOTHING_ITEM_TAG)
+        this.tag(ModTags.Items.WITCH_CLOTHING_ITEM_TAG)
                 .add(ModItems.WITCH_HAT_ITEM, ModItems.WITCH_ROBE_ITEM, ModItems.WITCH_LEGGINGS_ITEM);
-        this.tag(ModTags.ENEMY_CLOTHING_ITEM_TAG)
-                .addTag(ModTags.EVOKER_CLOTHING_ITEM_TAG,
-                        ModTags.PILLAGER_CLOTHING_ITEM_TAG,
-                        ModTags.VINDICATOR_CLOTHING_ITEM_TAG,
-                        ModTags.WITCH_CLOTHING_ITEM_TAG);
-        this.tag(ModTags.SANTA_CLOTHING_ITEM_TAG)
+        this.tag(ModTags.Items.ENEMY_CLOTHING_ITEM_TAG)
+                .addTag(ModTags.Items.EVOKER_CLOTHING_ITEM_TAG,
+                        ModTags.Items.PILLAGER_CLOTHING_ITEM_TAG,
+                        ModTags.Items.VINDICATOR_CLOTHING_ITEM_TAG,
+                        ModTags.Items.WITCH_CLOTHING_ITEM_TAG);
+        this.tag(ModTags.Items.SANTA_CLOTHING_ITEM_TAG)
                 .add(ModItems.SANTA_HAT_ITEM, ModItems.SANTA_COAT_ITEM, ModItems.SANTA_LEGGINGS_ITEM);
     }
 }

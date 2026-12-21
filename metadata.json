@@ -1,10 +1,10 @@
 {
-    "minecraft": "26.4",
+    "minecraft": "26.4.1",
     "mod": {
         "id": "villagemasquerade",
         "group": "fuzs.villagemasquerade",
         "name": "Village Masquerade",
-        "version": "26.4.0",
+        "version": "26.4.1",
         "authors": [
             "EnderPreston",
             "Fuzs"
